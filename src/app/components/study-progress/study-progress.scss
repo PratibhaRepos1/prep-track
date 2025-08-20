@@ -1,0 +1,20 @@
+@use '../../../styles.scss' as *;
+
+.text-coral {
+  color: $living-coral-2;
+}
+
+.btn-coral {
+  background-color: $living-coral-2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+
+  &:hover {
+    background-color: $living-coral-1;
+  }
+}
+
+.table-coral {
+  background-color: $living-coral-3;
+}
